@@ -1,0 +1,1 @@
+# SmartPredict-Industrial-Anomaly-Detection-Platform
